@@ -23,3 +23,4 @@ def compress_string(text):
     result += text[-1] + str(count)
     
     return result
+print(compress_string(text))
